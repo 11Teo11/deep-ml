@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**7** solved · 1 problems · 0 labs · 5 math · 1 intuition
+**8** solved · 2 problems · 0 labs · 5 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -12,6 +12,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
+| [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-24 | [solution](problems/0121-vector-element-wise-sum) |
 | [Divide Dataset Based on Feature Threshold](https://www.deep-ml.com/problems/31) | medium | 2026-12-24 | [solution](problems/0031-divide-dataset-based-on-feature-threshold) |
 
 ## Math
