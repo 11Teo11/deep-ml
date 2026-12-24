@@ -1,0 +1,18 @@
+{
+  "generated_at": "2026-12-24T19:52:22.125Z",
+  "items": {
+    "problem:31": {
+      "kind": "problem",
+      "id": "31",
+      "title": "Divide Dataset Based on Feature Threshold",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/31",
+      "path": "problems/0031-divide-dataset-based-on-feature-threshold",
+      "first_solved_at": "2026-12-24T19:52:17.676Z",
+      "last_pushed_at": "2026-12-24T19:52:17.676Z",
+      "language": "python",
+      "lines": 13
+    }
+  }
+}
